@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+<div class="dashboard-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2>Port<span>Folio.</span></h2>
+
+        <p class="menu-title">MENU</p>
+
+        <a href="#dashboard" class="active">🏠 Dashboard</a>
+        <a href="#profile">👤 My Profile</a>
+        <a href="#portfolio">💼 My Portfolio</a>
+        <a href="#resume">📄 Upload Resume</a>
+        <a href="#friends">🤝 Friends</a>
+
+        <button type="button" id="logoutBtn" class="logout-btn">
+            ↪ Logout
+        </button>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div>
+                <h2>Dashboard</h2>
+                <p>Manage your professional workspace.</p>
+            </div>
+
+            <div class="live-clock">
+                <h3 id="liveTime">00:00:00 AM</h3>
+                <p id="liveDate">Loading date...</p>
+            </div>
+
+            <div class="user-avatar" id="userAvatar">U</div>
+        </header>
+
+        <!-- Welcome -->
+        <section id="dashboard" class="welcome-section">
+            <h1>Welcome, <span id="userName">User</span>! 👋</h1>
+            <p>
+                Welcome to your personal Portfolio Management System.
+                Manage your profile, resume and connections here.
+            </p>
+        </section>
+
+        <!-- Dashboard Cards -->
+        <section class="dashboard-cards">
+
+            <div class="dash-card">
+                <div class="card-icon">👤</div>
+                <h3>My Profile</h3>
+                <p>Manage your personal information.</p>
+                <a href="#profile">View Profile →</a>
+            </div>
+
+            <div class="dash-card">
+                <div class="card-icon">📄</div>
+                <h3>My Resume</h3>
+                <p>Upload and manage your resume.</p>
+                <a href="#resume">Upload Resume →</a>
+            </div>
+
+            <div class="dash-card">
+                <div class="card-icon">🤝</div>
+                <h3>Friends</h3>
+                <p>Connect with other users.</p>
+                <a href="#friends">View Friends →</a>
+            </div>
+
+        </section>
+
+        <!-- Profile -->
+        <section id="profile" class="dashboard-section">
+            <h2>My Profile</h2>
+            <p class="profile-subtitle">Manage your personal information.</p>
+
+            <form id="profileForm">
+
+                <div class="photo-section">
+                    <img id="profilePreview"
+                         src="https://placehold.co/120x120?text=Photo"
+                         alt="Profile Photo">
+
+                    <div>
+                        <label for="profilePhoto" class="photo-label">
+                            Upload Profile Photo
+                        </label>
+
+                        <input type="file"
+                               id="profilePhoto"
+                               accept="image/*">
+                    </div>
+                </div>
+
+                <div class="profile-form">
+
+                    <div class="form-group">
+                        <label for="editName">Full Name</label>
+                        <input type="text" id="editName" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editEmail">Email</label>
+                        <input type="email" id="editEmail" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editCity">City</label>
+                        <input type="text" id="editCity" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editAbout">About Me</label>
+                        <textarea id="editAbout"
+                                  placeholder="Write something about yourself..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="editSkills">Skills</label>
+                        <input type="text" id="editSkills"
+                               placeholder="HTML, CSS, JavaScript">
+                    </div>
+
+                </div>
+
+                <button type="submit" class="save-profile-btn">
+                    Save Changes
+                </button>
+
+                <p id="profileMessage" class="message"></p>
+
+            </form>
+        </section>
+
+        <!-- Portfolio -->
+        <section id="portfolio" class="dashboard-section">
+
+            <h2>⭐ My Portfolio</h2>
+            <p>Showcase your skills, education and projects.</p>
+
+            <div class="portfolio-grid">
+
+                <div class="portfolio-box">
+                    <h3>👩‍💻 About Me</h3>
+                    <p id="portfolioAbout">
+                        I am a Computer Science Engineering student
+                        interested in web development and programming.
+                        I enjoy learning new technologies.
+                    </p>
+                </div>
+
+                <div class="portfolio-box">
+                    <h3>💡 My Skills</h3>
+                    <div class="skill-list" id="portfolioSkills">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>C</span>
+                        <span>C++</span>
+                        <span>Java</span>
+                    </div>
+                </div>
+
+                <div class="portfolio-box">
+                    <h3>🎓 Education</h3>
+                    <h4>Bachelor of Technology</h4>
+                    <p>Computer Science Engineering</p>
+                    <p>Currently Pursuing</p>
+                </div>
+
+                <div class="portfolio-box">
+                    <h3>🚀 My Projects</h3>
+
+                    <div class="project-card">
+                        <h4>Portfolio Management System</h4>
+                        <p>Manage profiles, upload resumes and connect with friends.</p>
+                        <small>HTML | CSS | JavaScript</small>
+                    </div>
+
+                    <div class="project-card">
+                        <h4>Student Academic Performance Evaluation System</h4>
+                        <p>Manage and evaluate student academic performance.</p>
+                        <small>Database Management</small>
+                    </div>
+                </div>
+
+                <div class="portfolio-box achievements">
+                    <h3>🏆 Achievements</h3>
+                    <p>✓ Learning Web Development</p>
+                    <p>✓ Working on College Projects</p>
+                    <p>✓ Improving Programming Skills</p>
+                </div>
+
+            </div>
+        </section>
+
+      
+<!-- Resume Upload -->
+<section id="resume" class="dashboard-section">
+
+    <h2>Upload Resume</h2>
+    <p>Upload and manage your professional resume.</p>
+
+    <div class="resume-upload-box">
+
+        <label for="resumeFile">Select Your Resume</label>
+
+        <input type="file"
+               id="resumeFile"
+               accept=".pdf,.doc,.docx">
+
+        <p id="resumeMessage">No resume uploaded yet.</p>
+
+        <div class="resume-actions">
+
+            <!-- Uploaded Resume -->
+            <a id="resumeView" href="#" target="_blank"
+               rel="noopener" style="display:none;">
+                View Uploaded Resume
+            </a>
+
+            <a id="resumeDownload" href="#" download
+               style="display:none;">
+                Download Uploaded Resume
+            </a>
+
+            <!-- Your Existing Resume -->
+            <a href="resume/Payal_Resume_Repaired.docx" download>
+                Download My Resume
+            </a>
+
+            <a href="resume/Payal_Resume_Repaired.docx"
+               target="_blank" rel="noopener">
+                View My Resume
+            </a>
+
+            <button type="button" id="removeResume">
+                Remove Resume
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+        <!-- Friends -->
+        <section id="friends" class="dashboard-section">
+
+            <h2>Friends & Connections</h2>
+            <p>Connect with other users.</p>
+
+            <div class="friend-search">
+                <h3>Add Friend</h3>
+
+                <form id="friendForm">
+                    <input type="email"
+                           id="friendEmail"
+                           placeholder="Enter friend's email"
+                           required>
+
+                    <button type="submit" id="addFriendBtn">
+                        Add Friend
+                    </button>
+                </form>
+
+                <p id="friendMessage" class="message"></p>
+            </div>
+
+            <div class="friend-list">
+                <h3>My Friends</h3>
+
+                <div id="friendsList">
+                    No friends added yet.
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>
